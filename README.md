@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm Ela,
+i am currently learing Apple App Development.
 <!--
 **ElaWayne/ElaWayne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
